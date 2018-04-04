@@ -13,5 +13,5 @@ utopian.java API uses features of java 8 such as lambda expressions, Subset of J
 * [gson](https://github.com/google/gson)
 
 ### Tutorials
-* Synchronous API
-* Asynchronous API
+* [Synchronous API](https://github.com/faob-dev/utopian.java/wiki/Synchronous-API-examples)
+* [Asynchronous API](https://github.com/faob-dev/utopian.java/wiki/Asynchronous-API-examples)
