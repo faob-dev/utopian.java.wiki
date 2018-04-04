@@ -6,7 +6,7 @@ service
         .asJsonArray()
         .getAsync(results -> {
             for (JsonElement result : results) {
-                System.out.println(result.getAsJsonObject().get("account").getAsString());
+              System.out.println(result.getAsJsonObject().get("account").getAsString());
             }
         }, e -> {
             e.printStackTrace();
@@ -33,7 +33,7 @@ service
         .asJsonArray()
         .getAsync(results -> {
             for (JsonElement result : results) {
-                System.out.println(result.getAsJsonObject().get("account").getAsString());
+              System.out.println(result.getAsJsonObject().get("account").getAsString());
             }
         }, e -> {
             e.printStackTrace();
@@ -80,7 +80,7 @@ service
         .moderator("espoem")
         .asJsonObject()
         .getAsync(moderatorJson -> {
-            System.out.println(moderatorJson.get("total_moderated").getAsString());
+          System.out.println(moderatorJson.get("total_moderated").getAsString());
         }, e -> {
             e.printStackTrace();
         });
@@ -102,7 +102,7 @@ service
         .sponsor("freedom")
         .asJsonObject()
         .getAsync(sponsorJson -> {
-            System.out.println(sponsorJson.get("total_paid_rewards_steem").getAsDouble());
+          System.out.println(sponsorJson.get("total_paid_rewards_steem").getAsDouble());
         }, e -> {
             e.printStackTrace();
         });
@@ -125,7 +125,7 @@ service
         .asJsonArray()
         .getAsync(results -> {
             for (JsonElement result : results) {
-                System.out.println(result.getAsJsonObject().get("title").getAsString());
+              System.out.println(result.getAsJsonObject().get("title").getAsString());
             }
         }, e -> {
             e.printStackTrace();
@@ -156,7 +156,7 @@ service
         .asJsonArray()
         .getAsync(results -> {
             for (JsonElement result : results) {
-                System.out.println(result.getAsJsonObject().get("title").getAsString());
+              System.out.println(result.getAsJsonObject().get("title").getAsString());
             }
         }, e -> {
             e.printStackTrace();
@@ -224,7 +224,7 @@ service
         .asJsonArray()
         .getAsync(results -> {
             for (JsonElement result : results) {
-                System.out.println(result.getAsJsonObject().get("title").getAsString());
+              System.out.println(result.getAsJsonObject().get("title").getAsString());
             }
         }, e -> {
             e.printStackTrace();
@@ -250,7 +250,7 @@ service
         .asJsonArray()
         .getAsync(results -> {
             for (JsonElement result : results) {
-                System.out.println(result.getAsJsonObject().get("title").getAsString());
+              System.out.println(result.getAsJsonObject().get("title").getAsString());
             }
         }, e -> {
             e.printStackTrace();
@@ -276,7 +276,7 @@ service
         .asJsonArray()
         .getAsync(results -> {
             for (JsonElement result : results) {
-                System.out.println(result.getAsJsonObject().get("_id").getAsString());
+              System.out.println(result.getAsJsonObject().get("_id").getAsString());
             }
         }, e -> {
             e.printStackTrace();
