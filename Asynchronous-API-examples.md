@@ -1,3 +1,8 @@
+####  Creating utopian service object
+``` Java
+UtopianService service = new DefaultUtopianService();
+```
+
 #### 1. Get and print all moderator's names
 ``` Java
 //Using JsonArray API
