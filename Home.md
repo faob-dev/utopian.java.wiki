@@ -1,6 +1,6 @@
 ### Overview
 
-Java API for utopian.io REST service, covers all aspects of official javascript ibrary [utopian-api](https://www.npmjs.com/package/utopian-api). Uses latest java version and http library and will work on both desktop and android platform.
+Typesafe Java API for utopian.io REST service, covers all aspects of official javascript ibrary [utopian-api](https://www.npmjs.com/package/utopian-api). Uses latest java version and http library and will work on both desktop and android platform.
 
 ### Requirements
 * Java 8
