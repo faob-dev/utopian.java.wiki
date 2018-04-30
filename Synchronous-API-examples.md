@@ -1,5 +1,8 @@
 ####  Creating utopian service object
 ``` Java
+System.setProperty("API_KEY", "your-key");
+System.setProperty("API_KEY_ID", "your-key-id");
+
 UtopianService service = new DefaultUtopianService();
 ```
 
